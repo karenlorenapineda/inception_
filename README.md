@@ -22,7 +22,7 @@ ___This project has been created as part of the 42 curriculum by kpineda-___
     - [Docker Compose Documentation](https://docs.docker.com/compose/)
     - [NGINX Documentation](https://nginx.org/en/docs/)
     - [WordPress Documentation](https://wordpress.org/support/)
-    - [MariaDB Documentation](https://mariadb.com/kb/en/)
+    - [MariaDB Documentation](https://mariadb.com/docs)
   - ### AI Usage
     - Improving the structure and readability of the README documentation.
     - Explaining Docker concepts and container configuration.
@@ -40,3 +40,4 @@ ___This project has been created as part of the 42 curriculum by kpineda-___
   - ### Docker Volumes vs Bind Mounts.
     - **Docker Volumes:** Docker-managed storage designed for persistent data. Volumes are portable, easy to back up, and independent of the host filesystem structure.
     - **Bind Mounts:** Link a file or directory from the host machine directly into a container. They are useful during development but depend on the host filesystem and provide less portability and isolation than volumes.
+
