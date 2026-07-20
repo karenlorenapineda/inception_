@@ -18,7 +18,7 @@ ___This project has been created as part of the 42 curriculum by kpineda-___
   - Detailed instructions for launching and using the project can be found in the `USER_DOC.md`.
 - ## Resources
   - ### References
-    - [Docker Documentation](https://docs.docker.com/)
+    - [Docker Documentation](https://docs.docker.com/guides/)
     - [Docker Compose Documentation](https://docs.docker.com/compose/)
     - [NGINX Documentation](https://nginx.org/en/docs/)
     - [WordPress Documentation](https://wordpress.org/support/)
